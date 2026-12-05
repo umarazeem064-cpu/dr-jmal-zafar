@@ -1,0 +1,8 @@
+{
+  "name": "Dr. Jamal Zafar Medical Center & Diabetes Clinic — G-8 Markaz, Islamabad",
+  "description": "Official healthcare & OPD appointment portal for Dr. Jamal Zafar Medical Center (Hanif Diabetes Center, Pakland Square, G-8 Markaz, Islamabad). Book WhatsApp OPD tokens, explore medical & diagnostic services, view Mon/Wed/Fri timings, and get Google Maps directions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,1551 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Jamal Zafar Medical Center &amp; Diabetes Clinic — G-8 Markaz, Islamabad</title>
+  <meta name="description" content="Official healthcare &amp; OPD appointment portal for Dr. Jamal Zafar Medical Center (Hanif Diabetes Center, Pakland Square, G-8 Markaz, Islamabad). Book WhatsApp OPD tokens, explore medical &amp; diagnostic services, view Mon/Wed/Fri timings, and get Google Maps directions." />
+  <meta property="og:title" content="Dr. Jamal Zafar Medical Center &amp; Diabetes Clinic — G-8 Markaz, Islamabad" />
+  <meta property="og:description" content="Trusted Internal Medicine, Diabetes Care &amp; Multi-Specialty Outpatient Services in G-8 Markaz, Islamabad. Rated 4.3★ on Google Maps. Book OPD appointments via WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Typography: Plus Jakarta Sans (Display), DM Sans (Body), IBM Plex Mono (Data/Tabular), Noto Sans Arabic (Urdu) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+Arabic:wght@400;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN for standalone Netlify single-file deployment -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', '"Noto Sans Arabic"', 'sans-serif'],
+            sans: ['"DM Sans"', '"Noto Sans Arabic"', 'sans-serif'],
+            mono: ['"IBM Plex Mono"', 'monospace'],
+          },
+          colors: {
+            clinical: {
+              royal: '#1D4ED8',
+              deep: '#1E40AF',
+              teal: '#0D9488',
+              navy: '#0F172A',
+              crimson: '#DC2626',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Initialize theme preference before first paint to prevent light/dark flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('jzmc_theme');
+        if (saved === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <style>
+    :root {
+      color-scheme: light;
+    }
+    html.dark {
+      color-scheme: dark;
+    }
+    body {
+      font-family: 'DM Sans', 'Noto Sans Arabic', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    h1, h2, h3, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Arabic', system-ui, sans-serif;
+      text-wrap: balance;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    /* RTL Urdu typography refinements */
+    html[dir="rtl"] body {
+      font-family: 'Noto Sans Arabic', 'DM Sans', sans-serif;
+      line-height: 1.75;
+    }
+    html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3 {
+      font-family: 'Noto Sans Arabic', 'Plus Jakarta Sans', sans-serif;
+    }
+    /* Smooth transition strictly on compositor properties */
+    .card-lift {
+      transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms ease;
+    }
+    .card-lift:hover {
+      transform: translateY(-2px);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      .card-lift, .card-lift:hover { transition: none !important; transform: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100 selection:bg-blue-700 selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- 1. TOP EMERGENCY HELPLINE & UTILITY BAR (Non-sticky to preserve mobile viewport) -->
+  <!-- ===================================================================== -->
+  <div class="bg-slate-50 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-1 text-slate-700 dark:text-slate-300">
+        <a href="tel:+923215299763" class="inline-flex items-center gap-1.5 font-semibold text-red-700 dark:text-red-400 hover:underline whitespace-nowrap">
+          <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span data-i18n="top_helpline">Clinic &amp; Emergency Desk:</span>
+          <span class="font-mono tabular-nums">+92 321 5299763</span>
+        </a>
+        <span class="hidden sm:inline text-slate-300 dark:text-slate-700" aria-hidden="true">|</span>
+        <span class="hidden sm:inline text-slate-600 dark:text-slate-400 tabular-nums" data-i18n="top_hours">
+          OPD Hours: Mon · Wed · Fri (9:00 AM – 1:00 PM)
+        </span>
+      </div>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="https://wa.me/923215299763?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20book%20an%20OPD%20appointment%20at%20Dr.%20Jamal%20Zafar%20Medical%20Center%2C%20G-8%20Markaz." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-medium text-teal-700 dark:text-teal-400 hover:underline whitespace-nowrap shrink-0">
+          <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          <span data-i18n="top_whatsapp">WhatsApp OPD Desk</span>
+        </a>
+
+        <span class="text-slate-300 dark:text-slate-700" aria-hidden="true">|</span>
+
+        <!-- English / Urdu Switcher -->
+        <button id="langToggleBtn" type="button" aria-label="Switch language between English and Urdu" class="px-2.5 py-1 rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-200 font-medium hover:border-blue-600 dark:hover:border-blue-400 transition-colors whitespace-nowrap shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-600">
+          اردو / EN
+        </button>
+
+        <!-- Light / Dark Theme Switch -->
+        <button id="themeToggleBtn" type="button" aria-label="Toggle dark mode" class="p-1.5 rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:border-blue-600 dark:hover:border-blue-400 transition-colors shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-600">
+          <svg id="themeIconSun" class="w-3.5 h-3.5 hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg id="themeIconMoon" class="w-3.5 h-3.5 block dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 2. STICKY NAVIGATION HEADER (Clean 3-Zone Top Bar Contract)           -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
+      <!-- Zone 1: Single-line Brand Wordmark -->
+      <a href="#home" class="font-display text-base sm:text-lg font-bold tracking-tight text-slate-900 dark:text-white whitespace-nowrap shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-600" data-i18n="brand_name">
+        Dr. Jamal Zafar Medical Center
+      </a>
+
+      <!-- Zone 2: Clean Single-Line Navigation Links -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#home" class="hover:text-blue-700 dark:hover:text-blue-400 hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0" data-i18n="nav_home">Home</a>
+        <a href="#departments" class="hover:text-blue-700 dark:hover:text-blue-400 hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0" data-i18n="nav_departments">Departments</a>
+        <a href="#diagnostics" class="hover:text-blue-700 dark:hover:text-blue-400 hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0" data-i18n="nav_diagnostics">Diagnostics</a>
+        <a href="#book-opd" class="hover:text-blue-700 dark:hover:text-blue-400 hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0" data-i18n="nav_book">Book OPD</a>
+        <a href="#reviews" class="hover:text-blue-700 dark:hover:text-blue-400 hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0" data-i18n="nav_reviews">Reviews</a>
+        <a href="#location" class="hover:text-blue-700 dark:hover:text-blue-400 hover:underline underline-offset-4 transition-colors whitespace-nowrap shrink-0" data-i18n="nav_location">Location</a>
+      </nav>
+
+      <!-- Zone 3: Single Primary Action + Mobile Menu Trigger -->
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="#book-opd" class="px-4 py-2.5 rounded-lg bg-blue-700 hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-700 text-white text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600" data-i18n="nav_cta">
+          Book OPD Appointment
+        </a>
+        <button id="mobileMenuBtn" type="button" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Open navigation menu" class="lg:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileDrawer" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-4">
+      <nav aria-label="Mobile Navigation" class="flex flex-col gap-3 text-sm font-medium text-slate-700 dark:text-slate-200">
+        <a href="#home" class="mobile-nav-link py-2 border-b border-slate-100 dark:border-slate-800" data-i18n="nav_home">Home</a>
+        <a href="#departments" class="mobile-nav-link py-2 border-b border-slate-100 dark:border-slate-800" data-i18n="nav_departments">Departments</a>
+        <a href="#diagnostics" class="mobile-nav-link py-2 border-b border-slate-100 dark:border-slate-800" data-i18n="nav_diagnostics">Diagnostics</a>
+        <a href="#book-opd" class="mobile-nav-link py-2 border-b border-slate-100 dark:border-slate-800" data-i18n="nav_book">Book OPD</a>
+        <a href="#reviews" class="mobile-nav-link py-2 border-b border-slate-100 dark:border-slate-800" data-i18n="nav_reviews">Reviews</a>
+        <a href="#location" class="mobile-nav-link py-2" data-i18n="nav_location">Location</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =================================================================== -->
+    <!-- 3. HERO SECTION                                                     -->
+    <!-- =================================================================== -->
+    <section id="home" class="bg-gradient-to-b from-blue-50/70 via-white to-white dark:from-slate-900 dark:via-slate-950 dark:to-slate-950 border-b border-slate-200 dark:border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+          <!-- Hero Copy Column -->
+          <div class="lg:col-span-6 flex flex-col justify-center">
+            <!-- Unboxed metadata line per Zero-Pill Discipline -->
+            <p class="text-xs sm:text-sm font-medium text-blue-700 dark:text-blue-400 mb-4 flex flex-wrap items-center gap-x-2 gap-y-1">
+              <span data-i18n="hero_loc_tag">G-8 Markaz, Islamabad</span>
+              <span aria-hidden="true">·</span>
+              <span class="tabular-nums font-semibold" data-i18n="hero_rating_tag">4.3 ★ (43 Google Reviews)</span>
+              <span aria-hidden="true">·</span>
+              <span data-i18n="hero_spec_tag">Diabetologist &amp; Medical Clinic</span>
+            </p>
+
+            <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 dark:text-white leading-[1.15] mb-5" data-i18n="hero_headline">
+              Compassionate Clinical Care &amp; Specialized Diabetes Excellence
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-xl mb-8" data-i18n="hero_subtitle">
+              Led by Prof. Dr. Jamal Zafar (Ex-Chairman Department of Medicine, PIMS) at Hanif Diabetes Center, Pakland Square, G-8 Markaz. Evidence-based internal medicine, chronic metabolic care, and coordinated diagnostic services for patients and families across Islamabad.
+            </p>
+
+            <!-- Primary & Secondary Hero CTAs -->
+            <div class="flex flex-wrap items-center gap-4 mb-8">
+              <a href="#book-opd" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-blue-700 hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-700 text-white text-sm sm:text-base font-semibold transition-colors whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600" data-i18n="hero_cta_primary">
+                Book WhatsApp OPD
+              </a>
+              <a href="#departments" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-100 text-sm sm:text-base font-semibold transition-colors whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-600" data-i18n="hero_cta_secondary">
+                Explore Departments
+              </a>
+            </div>
+
+            <!-- Quiet verified clinic facts -->
+            <div class="pt-6 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-600 dark:text-slate-400">
+              <span data-i18n="hero_fact_1">Pakland Square, 1st Floor (Offices 5, 6, 7)</span>
+              <span aria-hidden="true" class="hidden sm:inline text-slate-300 dark:text-slate-700">·</span>
+              <span data-i18n="hero_fact_2">Wheelchair Accessible Entrance &amp; Parking</span>
+              <span aria-hidden="true" class="hidden sm:inline text-slate-300 dark:text-slate-700">·</span>
+              <span data-i18n="hero_fact_3">Appointments Recommended</span>
+            </div>
+          </div>
+
+          <!-- Hero Media Column (Unique Image #1) -->
+          <div class="lg:col-span-6 flex">
+            <div class="relative w-full rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900 aspect-video lg:aspect-auto lg:min-h-[420px]">
+              <img
+                src="/src/assets/images/hero_medical_clinic_1796465585317.jpg"
+                alt="Bright modern reception and waiting lounge at Dr. Jamal Zafar Medical Center in Islamabad"
+                fetchpriority="high"
+                loading="eager"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex flex-col items-center justify-center p-8 text-center bg-gradient-to-br from-blue-50 to-slate-100 dark:from-slate-900 dark:to-slate-800">
+                <svg class="w-12 h-12 text-blue-700 dark:text-blue-400 mb-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5m-4 0h4"/>
+                </svg>
+                <p class="font-display font-semibold text-slate-800 dark:text-slate-200">Dr. Jamal Zafar Medical Center — G-8 Markaz, Islamabad</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Column Full-Width Clinical Summary Strip below Hero Split -->
+        <div class="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 pt-8 border-t border-slate-200 dark:border-slate-800">
+          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+            <p class="text-xs text-slate-500 dark:text-slate-400 mb-1" data-i18n="kpi_1_label">Senior Clinical Legacy</p>
+            <p class="font-display text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tabular-nums" data-i18n="kpi_1_val">35+ Years</p>
+            <p class="text-xs text-slate-600 dark:text-slate-400 mt-1" data-i18n="kpi_1_sub">Ex-Chairman Medicine, PIMS</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+            <p class="text-xs text-slate-500 dark:text-slate-400 mb-1" data-i18n="kpi_2_label">Verified Google Rating</p>
+            <p class="font-display text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tabular-nums">4.3 ★ / 5.0</p>
+            <p class="text-xs text-slate-600 dark:text-slate-400 mt-1 tabular-nums" data-i18n="kpi_2_sub">Across 43 Google Reviews</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+            <p class="text-xs text-slate-500 dark:text-slate-400 mb-1" data-i18n="kpi_3_label">OPD Clinic Schedule</p>
+            <p class="font-display text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tabular-nums" data-i18n="kpi_3_val">Mon · Wed · Fri</p>
+            <p class="text-xs text-slate-600 dark:text-slate-400 mt-1 tabular-nums">9:00 AM – 1:00 PM</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+            <p class="text-xs text-slate-500 dark:text-slate-400 mb-1" data-i18n="kpi_4_label">Direct Reception &amp; WhatsApp</p>
+            <p class="font-mono text-lg sm:text-xl font-bold text-blue-700 dark:text-blue-400 tabular-nums">0321 5299763</p>
+            <p class="text-xs text-slate-600 dark:text-slate-400 mt-1" data-i18n="kpi_4_sub">Pakland Square, G-8 Markaz</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 4. MEDICAL DEPARTMENTS & SPECIALTIES (8 CARDS)                      -->
+    <!-- =================================================================== -->
+    <section id="departments" class="py-16 lg:py-24 bg-white dark:bg-slate-950">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12">
+          <p class="text-xs sm:text-sm font-semibold text-teal-700 dark:text-teal-400 mb-2" data-i18n="dept_kicker">Clinical Specialties &amp; Outpatient Care</p>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white mb-4" data-i18n="dept_title">
+            Medical Departments &amp; Coordinated Care Units
+          </h2>
+          <p class="text-slate-600 dark:text-slate-300 text-base leading-relaxed" data-i18n="dept_intro">
+            Centered on Internal Medicine and Diabetes Management at Hanif Diabetes Center, G-8 Markaz, with direct outpatient consultation and coordinated specialist referrals across our medical network. Select any department below to pre-fill your OPD booking request.
+          </p>
+        </div>
+
+        <!-- 2 Marquee Featured Departments with Unique .JPG Images -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+          <!-- Dept 1: General Medicine & Internal Care (Diabetes & Endocrine) — Unique Image #2 -->
+          <article class="card-lift rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img
+                src="/src/assets/images/dept_diabetes_internal_1796465585268.jpg"
+                alt="Internal Medicine and Diabetes consultation desk with glucometer and blood pressure monitor"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center p-6 text-slate-500 dark:text-slate-400">
+                <span>General Medicine &amp; Diabetes Care</span>
+              </div>
+            </div>
+            <div class="p-6 sm:p-8 flex flex-col flex-1 justify-between">
+              <div>
+                <p class="text-xs font-medium text-blue-700 dark:text-blue-400 mb-2">01 · Core Specialty</p>
+                <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mb-3" data-i18n="dept_1_title">
+                  General Medicine, Internal Care &amp; Diabetology
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6" data-i18n="dept_1_desc">
+                  Comprehensive evaluation and long-term control of Type 1 &amp; Type 2 diabetes, insulin optimization, fever, infections, hypertension, thyroid disorders, and complex multi-system internal medicine conditions.
+                </p>
+              </div>
+              <button type="button" data-dept="General Medicine & Diabetes Care" class="book-dept-btn w-full sm:w-auto self-start px-5 py-2.5 rounded-lg bg-blue-700 hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-700 text-white text-sm font-semibold transition-colors whitespace-nowrap">
+                <span data-i18n="btn_book_dept">Book OPD in This Department</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Dept 2: Cardiology & Chest Care — Unique Image #3 -->
+          <article class="card-lift rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-slate-200 dark:bg-slate-800">
+              <img
+                src="/src/assets/images/dept_cardiology_diagnostics_1796465585418.jpg"
+                alt="Cardiology and Chest Care ECG monitoring suite"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center p-6 text-slate-500 dark:text-slate-400">
+                <span>Cardiology &amp; Chest Care</span>
+              </div>
+            </div>
+            <div class="p-6 sm:p-8 flex flex-col flex-1 justify-between">
+              <div>
+                <p class="text-xs font-medium text-teal-700 dark:text-teal-400 mb-2">02 · Cardiac &amp; Metabolic</p>
+                <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white mb-3" data-i18n="dept_2_title">
+                  Cardiology, Hypertension &amp; Chest Care
+                </h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6" data-i18n="dept_2_desc">
+                  Digital 12-lead ECG screening, resistant blood pressure management, diabetic cardiovascular risk prevention, post-bypass metabolic control, asthma, COPD, and respiratory chest care.
+                </p>
+              </div>
+              <button type="button" data-dept="Cardiology & Chest Care" class="book-dept-btn w-full sm:w-auto self-start px-5 py-2.5 rounded-lg bg-blue-700 hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-700 text-white text-sm font-semibold transition-colors whitespace-nowrap">
+                <span data-i18n="btn_book_dept">Book OPD in This Department</span>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Remaining 6 Specialized Department Cards (Clean Typographic + Clinical SVG Architecture) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Dept 3: 24/7 Emergency & Acute Care Guidance -->
+          <article class="card-lift rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-semibold text-red-700 dark:text-red-400">03 · Acute Stabilization</span>
+                <svg class="w-5 h-5 text-red-600 dark:text-red-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m6-6H6"/>
+                </svg>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="dept_3_title">
+                Emergency Triage &amp; Acute Care Guidance
+              </h3>
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6" data-i18n="dept_3_desc">
+                Immediate clinical triage during OPD hours for severe hypoglycemia, acute fever, or blood pressure spikes, plus rapid coordination with adjacent PIMS G-8/3 24/7 Emergency Trauma Center after hours.
+              </p>
+            </div>
+            <button type="button" data-dept="24/7 Emergency & Trauma Care" class="book-dept-btn w-full py-2.5 px-4 rounded-lg border border-slate-300 dark:border-slate-700 hover:border-blue-700 dark:hover:border-blue-400 text-slate-800 dark:text-slate-100 text-sm font-semibold transition-colors whitespace-nowrap">
+              <span data-i18n="btn_book_dept">Book OPD in This Department</span>
+            </button>
+          </article>
+
+          <!-- Dept 4: Gynecology & Obstetrics -->
+          <article class="card-lift rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">04 · Mother &amp; Child</span>
+                <svg class="w-5 h-5 text-teal-700 dark:text-teal-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 0 0 0 6.364L12 20.364l7.682-7.682a4.5 4.5 0 0 0-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 0 0-6.364 0z"/>
+                </svg>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="dept_4_title">
+                Gynecology, Antenatal &amp; Gestational Care
+              </h3>
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6" data-i18n="dept_4_desc">
+                Coordinated women's health, gestational diabetes screening, pregnancy thyroid management, antenatal checkups, and maternity specialist referrals within G-8 Markaz.
+              </p>
+            </div>
+            <button type="button" data-dept="Gynecology & Obstetrics (Mother & Child)" class="book-dept-btn w-full py-2.5 px-4 rounded-lg border border-slate-300 dark:border-slate-700 hover:border-blue-700 dark:hover:border-blue-400 text-slate-800 dark:text-slate-100 text-sm font-semibold transition-colors whitespace-nowrap">
+              <span data-i18n="btn_book_dept">Book OPD in This Department</span>
+            </button>
+          </article>
+
+          <!-- Dept 5: Pediatrics & Child Health -->
+          <article class="card-lift rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">05 · Family Wellness</span>
+                <svg class="w-5 h-5 text-blue-700 dark:text-blue-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 1 1 0 5.292M15 21H3v-1a6 6 0 0 1 12 0v1zm0 0h6v-1a6 6 0 0 0-9-5.197"/>
+                </svg>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="dept_5_title">
+                Pediatrics &amp; Child Health OPD
+              </h3>
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6" data-i18n="dept_5_desc">
+                Childhood illness consultations, growth &amp; nutrition assessment, juvenile diabetes guidance, vaccination advice, and pediatric respiratory care for families.
+              </p>
+            </div>
+            <button type="button" data-dept="Pediatrics & Child Health" class="book-dept-btn w-full py-2.5 px-4 rounded-lg border border-slate-300 dark:border-slate-700 hover:border-blue-700 dark:hover:border-blue-400 text-slate-800 dark:text-slate-100 text-sm font-semibold transition-colors whitespace-nowrap">
+              <span data-i18n="btn_book_dept">Book OPD in This Department</span>
+            </button>
+          </article>
+
+          <!-- Dept 6: General & Laparoscopic Surgery -->
+          <article class="card-lift rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">06 · Surgical Evaluation</span>
+                <svg class="w-5 h-5 text-teal-700 dark:text-teal-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5.586a1 1 0 0 1 .707.293l5.414 5.414a1 1 0 0 1 .293.707V19a2 2 0 0 1-2 2z"/>
+                </svg>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="dept_6_title">
+                General Surgery &amp; Diabetic Foot Care
+              </h3>
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6" data-i18n="dept_6_desc">
+                Pre-surgical medical fitness clearances, diabetic foot ulcer management, sterile wound dressing, minor outpatient procedures, and laparoscopic surgical referrals.
+              </p>
+            </div>
+            <button type="button" data-dept="General & Laparoscopic Surgery" class="book-dept-btn w-full py-2.5 px-4 rounded-lg border border-slate-300 dark:border-slate-700 hover:border-blue-700 dark:hover:border-blue-400 text-slate-800 dark:text-slate-100 text-sm font-semibold transition-colors whitespace-nowrap">
+              <span data-i18n="btn_book_dept">Book OPD in This Department</span>
+            </button>
+          </article>
+
+          <!-- Dept 7: Orthopedics & Physiotherapy -->
+          <article class="card-lift rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">07 · Mobility &amp; Joints</span>
+                <svg class="w-5 h-5 text-blue-700 dark:text-blue-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                </svg>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="dept_7_title">
+                Orthopedics, Neuropathy &amp; Physiotherapy
+              </h3>
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6" data-i18n="dept_7_desc">
+                Joint pain, osteoporosis, vitamin D deficiency, arthritis care, diabetic peripheral neuropathy relief, and guided mobility rehabilitation programs.
+              </p>
+            </div>
+            <button type="button" data-dept="Orthopedics & Physiotherapy" class="book-dept-btn w-full py-2.5 px-4 rounded-lg border border-slate-300 dark:border-slate-700 hover:border-blue-700 dark:hover:border-blue-400 text-slate-800 dark:text-slate-100 text-sm font-semibold transition-colors whitespace-nowrap">
+              <span data-i18n="btn_book_dept">Book OPD in This Department</span>
+            </button>
+          </article>
+
+          <!-- Dept 8: ENT, Eye & Dental OPD -->
+          <article class="card-lift rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">08 · Specialized OPD</span>
+                <svg class="w-5 h-5 text-teal-700 dark:text-teal-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                </svg>
+              </div>
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="dept_8_title">
+                ENT, Eye (Retinopathy) &amp; Dental OPD
+              </h3>
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-6" data-i18n="dept_8_desc">
+                Essential diabetic eye screening referrals, sinus &amp; throat infection consultations, and oral-health clearance coordinated with specialist clinics in Pakland Square &amp; G-8 Markaz.
+              </p>
+            </div>
+            <button type="button" data-dept="ENT, Eye & Dental OPD" class="book-dept-btn w-full py-2.5 px-4 rounded-lg border border-slate-300 dark:border-slate-700 hover:border-blue-700 dark:hover:border-blue-400 text-slate-800 dark:text-slate-100 text-sm font-semibold transition-colors whitespace-nowrap">
+              <span data-i18n="btn_book_dept">Book OPD in This Department</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 5. LEAD SPECIALIST CREDENTIALS & ACCESSIBILITY PROFILE              -->
+    <!-- =================================================================== -->
+    <section id="specialists" class="py-16 bg-slate-50 dark:bg-slate-900 border-y border-slate-200 dark:border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7">
+            <p class="text-xs sm:text-sm font-semibold text-blue-700 dark:text-blue-400 mb-2" data-i18n="doc_kicker">Lead Consultant Physician</p>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">
+              Prof. Dr. Jamal Zafar <span class="font-normal text-slate-500 dark:text-slate-400 text-lg sm:text-xl">· MBBS, FCPS (Medicine)</span>
+            </h2>
+            <p class="text-slate-600 dark:text-slate-300 leading-relaxed mb-6" data-i18n="doc_bio">
+              Former Chairman and Head of the Department of Medicine at Pakistan Institute of Medical Sciences (PIMS), Islamabad. With over 35 years of clinical teaching and tertiary care experience, Prof. Dr. Jamal Zafar provides unhurried, thorough clinical consultations—reviewing complete diagnostic histories and prior prescriptions to establish sustainable diabetes and internal medicine treatment plans.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+              <div class="p-4 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+                <p class="font-semibold text-slate-900 dark:text-white mb-1" data-i18n="doc_feat_1_t">Verified Google Accessibility</p>
+                <p class="text-xs text-slate-600 dark:text-slate-400" data-i18n="doc_feat_1_d">Wheelchair-accessible entrance, parking lot, seating, and accessible restrooms available on-site.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+                <p class="font-semibold text-slate-900 dark:text-white mb-1" data-i18n="doc_feat_2_t">Free Report Follow-Up Policy</p>
+                <p class="text-xs text-slate-600 dark:text-slate-400" data-i18n="doc_feat_2_d">Patients returning within the recommended follow-up window with lab reports are reviewed attentively.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="rounded-2xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-6 sm:p-8">
+              <div class="flex items-center justify-between pb-4 mb-5 border-b border-slate-200 dark:border-slate-800">
+                <div>
+                  <p class="text-xs text-slate-500 dark:text-slate-400">PIMS Ex-HOD Medicine</p>
+                  <p class="font-display font-bold text-lg text-slate-900 dark:text-white" data-i18n="doc_card_title">OPD Consultation Schedule</p>
+                </div>
+                <svg class="w-8 h-8 text-blue-700 dark:text-blue-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2z"/>
+                </svg>
+              </div>
+              <dl class="space-y-3 text-sm tabular-nums">
+                <div class="flex items-center justify-between">
+                  <dt class="font-medium text-slate-800 dark:text-slate-200">Monday</dt>
+                  <dd class="font-mono text-teal-700 dark:text-teal-400 font-semibold">9:00 AM – 1:00 PM</dd>
+                </div>
+                <div class="flex items-center justify-between">
+                  <dt class="font-medium text-slate-800 dark:text-slate-200">Wednesday</dt>
+                  <dd class="font-mono text-teal-700 dark:text-teal-400 font-semibold">9:00 AM – 1:00 PM</dd>
+                </div>
+                <div class="flex items-center justify-between">
+                  <dt class="font-medium text-slate-800 dark:text-slate-200">Friday</dt>
+                  <dd class="font-mono text-teal-700 dark:text-teal-400 font-semibold">9:00 AM – 1:00 PM</dd>
+                </div>
+                <div class="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-800 text-slate-500 dark:text-slate-400">
+                  <dt>Tue · Thu · Sat · Sun</dt>
+                  <dd class="font-mono">Closed (Book via WhatsApp)</dd>
+                </div>
+              </dl>
+              <div class="mt-6">
+                <a href="#book-opd" class="block w-full text-center py-3 px-4 rounded-lg bg-slate-900 hover:bg-slate-800 dark:bg-blue-600 dark:hover:bg-blue-700 text-white text-sm font-semibold transition-colors" data-i18n="doc_cta">
+                  Reserve OPD Token
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 6. DIAGNOSTICS, LABORATORY & IN-HOUSE FACILITIES                    -->
+    <!-- =================================================================== -->
+    <section id="diagnostics" class="py-16 lg:py-24 bg-white dark:bg-slate-950">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12">
+          <p class="text-xs sm:text-sm font-semibold text-teal-700 dark:text-teal-400 mb-2" data-i18n="diag_kicker">Diagnostics &amp; Medical Infrastructure</p>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white mb-4" data-i18n="diag_title">
+            Laboratory, Imaging &amp; Patient Facilities in G-8 Markaz
+          </h2>
+          <p class="text-slate-600 dark:text-slate-300 text-base leading-relaxed" data-i18n="diag_intro">
+            Located in Pakland Square, G-8 Markaz—Islamabad's premier medical diagnostic hub—patients benefit from same-visit access to computerized pathology testing, imaging suites, and 24/7 pharmacy support.
+          </p>
+        </div>
+
+        <!-- 2 Featured Diagnostic Facilities with Unique .JPG Images -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+          <!-- Facility 1: Computerized Pathology Lab — Unique Image #4 -->
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 overflow-hidden grid grid-cols-1 sm:grid-cols-5">
+            <div class="sm:col-span-2 aspect-[4/3] sm:aspect-auto bg-slate-200 dark:bg-slate-800">
+              <img
+                src="/src/assets/images/facility_pathology_lab_1796465585762.jpg"
+                alt="Computerized clinical pathology and diabetes blood testing laboratory"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center p-4 text-xs text-slate-500">Pathology Lab</div>
+            </div>
+            <div class="sm:col-span-3 p-6 flex flex-col justify-center">
+              <p class="text-xs font-medium text-blue-700 dark:text-blue-400 mb-1">Diagnostics · Same-Day Results</p>
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="fac_1_title">
+                Computerized Pathology &amp; HbA1c Lab
+              </h3>
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-i18n="fac_1_desc">
+                Fast, accurate HbA1c, fasting/random blood glucose, lipid profile, liver &amp; renal function tests (LFTs/RFTs), CBC, and thyroid panels to guide precise clinical prescriptions.
+              </p>
+            </div>
+          </div>
+
+          <!-- Facility 2: Digital X-Ray & Ultrasound — Unique Image #5 -->
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 overflow-hidden grid grid-cols-1 sm:grid-cols-5">
+            <div class="sm:col-span-2 aspect-[4/3] sm:aspect-auto bg-slate-200 dark:bg-slate-800">
+              <img
+                src="/src/assets/images/facility_ultrasound_imaging_1796465586600.jpg"
+                alt="Modern digital ultrasound and diagnostic radiology examination room"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex items-center justify-center p-4 text-xs text-slate-500">Ultrasound &amp; X-Ray</div>
+            </div>
+            <div class="sm:col-span-3 p-6 flex flex-col justify-center">
+              <p class="text-xs font-medium text-teal-700 dark:text-teal-400 mb-1">Imaging · High-Resolution</p>
+              <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white mb-2" data-i18n="fac_2_title">
+                Digital X-Ray &amp; Ultrasound Suite
+              </h3>
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-i18n="fac_2_desc">
+                High-resolution abdominal, pelvic, and vascular Doppler ultrasound alongside digital chest X-ray services coordinated seamlessly within the G-8 Markaz medical plaza.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Supporting Infrastructure Cards (Clean Architectural Cards, No Duplicate Images) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 p-6 bg-white dark:bg-slate-900">
+            <h3 class="font-display text-base font-bold text-slate-900 dark:text-white mb-2" data-i18n="fac_3_title">
+              24/7 Pharmacy &amp; Insulin Cold-Chain
+            </h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-i18n="fac_3_desc">
+              Authentic temperature-monitored insulins, oral hypoglycemics, blood pressure medications, and glucometer supplies immediately accessible in G-8 Markaz.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 p-6 bg-white dark:bg-slate-900">
+            <h3 class="font-display text-base font-bold text-slate-900 dark:text-white mb-2" data-i18n="fac_4_title">
+              Private Consultation &amp; Day-Care Suites
+            </h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-i18n="fac_4_desc">
+              Quiet, climate-controlled waiting lounge with wheelchair-accessible seating, private doctor examination suites, and coordinated inpatient ward referrals when needed.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 p-6 bg-white dark:bg-slate-900">
+            <h3 class="font-display text-base font-bold text-slate-900 dark:text-white mb-2" data-i18n="fac_5_title">
+              Sterile Procedure &amp; Foot Care Support
+            </h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed" data-i18n="fac_5_desc">
+              Clean clinical environment for vitals monitoring, blood sugar checks, ECG recording, and referral coordination to sterile surgical theaters for major procedures.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 7. INTERACTIVE WHATSAPP OPD APPOINTMENT BOOKING FORM                -->
+    <!-- =================================================================== -->
+    <section id="book-opd" class="py-16 lg:py-24 bg-slate-50 dark:bg-slate-900 border-y border-slate-200 dark:border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <!-- Booking Instructions Column -->
+          <div class="lg:col-span-5">
+            <p class="text-xs sm:text-sm font-semibold text-blue-700 dark:text-blue-400 mb-2" data-i18n="book_kicker">Fast Reception Desk</p>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white mb-4" data-i18n="book_title">
+              Book Your OPD Appointment via WhatsApp
+            </h2>
+            <p class="text-slate-600 dark:text-slate-300 leading-relaxed mb-6" data-i18n="book_intro">
+              Avoid unnecessary waiting at Pakland Square. Submit your details here to generate an instant OPD reference token and send your pre-filled appointment request directly to our clinic WhatsApp desk (+92 321 5299763).
+            </p>
+
+            <div class="rounded-2xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-6 space-y-4">
+              <div>
+                <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-1" data-i18n="book_note_1_t">Active OPD Consultation Days</p>
+                <p class="text-sm font-semibold text-slate-900 dark:text-white tabular-nums">Monday, Wednesday &amp; Friday · 9:00 AM – 1:00 PM</p>
+              </div>
+              <div class="pt-4 border-t border-slate-100 dark:border-slate-800">
+                <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-1" data-i18n="book_note_2_t">What to Bring for Your Visit</p>
+                <p class="text-sm text-slate-600 dark:text-slate-300" data-i18n="book_note_2_d">Previous prescriptions, recent HbA1c / blood sugar logs, and diagnostic reports so Prof. Dr. Jamal Zafar can review your complete history.</p>
+              </div>
+              <div class="pt-4 border-t border-slate-100 dark:border-slate-800">
+                <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-1" data-i18n="book_note_3_t">Direct Phone Inquiry</p>
+                <a href="tel:+923215299763" class="inline-flex items-center gap-2 text-sm font-mono font-semibold text-blue-700 dark:text-blue-400 hover:underline tabular-nums">
+                  +92 321 5299763 (0321-5299763)
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Booking Form Card -->
+          <div class="lg:col-span-7">
+            <div class="rounded-2xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-6 sm:p-8">
+              <form id="opdBookingForm" novalidate class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="patientName" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5" data-i18n="form_name">
+                      Patient Full Name <span class="text-red-600">*</span>
+                    </label>
+                    <input id="patientName" name="patientName" type="text" required placeholder="e.g., Muhammad Tariq" class="w-full px-4 py-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-600" />
+                  </div>
+
+                  <div>
+                    <label for="patientPhone" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5" data-i18n="form_phone">
+                      Phone / WhatsApp Number <span class="text-red-600">*</span>
+                    </label>
+                    <input id="patientPhone" name="patientPhone" type="tel" required placeholder="03XX-XXXXXXX" class="w-full px-4 py-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white font-mono text-sm focus:outline-none focus:ring-2 focus:ring-blue-600" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="departmentSelect" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5" data-i18n="form_dept">
+                      Select Department <span class="text-red-600">*</span>
+                    </label>
+                    <select id="departmentSelect" name="department" required class="w-full px-4 py-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
+                      <option value="General Medicine & Diabetes Care">General Medicine &amp; Diabetes Care</option>
+                      <option value="Cardiology & Chest Care">Cardiology &amp; Chest Care</option>
+                      <option value="24/7 Emergency & Trauma Care">Emergency Guidance &amp; Acute Care</option>
+                      <option value="Gynecology & Obstetrics (Mother & Child)">Gynecology &amp; Obstetrics (Mother &amp; Child)</option>
+                      <option value="Pediatrics & Child Health">Pediatrics &amp; Child Health</option>
+                      <option value="General & Laparoscopic Surgery">General &amp; Laparoscopic Surgery</option>
+                      <option value="Orthopedics & Physiotherapy">Orthopedics &amp; Physiotherapy</option>
+                      <option value="ENT, Eye & Dental OPD">ENT, Eye &amp; Dental OPD</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label for="visitType" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5" data-i18n="form_visit">
+                      Visit Type
+                    </label>
+                    <select id="visitType" name="visitType" class="w-full px-4 py-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
+                      <option value="OPD Consultation">OPD Consultation</option>
+                      <option value="Follow-up (Report Review)">Follow-up (Report Review)</option>
+                      <option value="Lab Test">Lab Test (Pathology / HbA1c)</option>
+                      <option value="Ultrasound">Ultrasound / Imaging</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="preferredDate" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5" data-i18n="form_date">
+                      Preferred Date <span class="text-red-600">*</span>
+                    </label>
+                    <input id="preferredDate" name="preferredDate" type="date" required class="w-full px-4 py-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white font-mono text-sm focus:outline-none focus:ring-2 focus:ring-blue-600" />
+                    <p id="dateHint" class="text-xs text-slate-500 dark:text-slate-400 mt-1">Clinic OPD is open Mon, Wed &amp; Fri (9:00 AM – 1:00 PM).</p>
+                  </div>
+
+                  <div>
+                    <label for="preferredSlot" class="block text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1.5" data-i18n="form_slot">
+                      Preferred Time Slot
+                    </label>
+                    <select id="preferredSlot" name="preferredSlot" class="w-full px-4 py-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
+                      <option value="Morning (9:00 AM – 11:00 AM)">Morning (9:00 AM – 11:00 AM)</option>
+                      <option value="Afternoon (11:00 AM – 1:00 PM)">Midday / Afternoon (11:00 AM – 1:00 PM)</option>
+                      <option value="Evening (Callback / Next Available OPD)">Evening Inquiry (Callback for Next OPD)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div id="formErrorBox" role="alert" class="hidden p-3.5 rounded-lg bg-red-50 dark:bg-red-950/60 border border-red-200 dark:border-red-800 text-sm text-red-700 dark:text-red-300 font-medium"></div>
+
+                <button type="submit" class="w-full py-3.5 px-6 rounded-lg bg-teal-700 hover:bg-teal-800 dark:bg-teal-600 dark:hover:bg-teal-700 text-white text-sm sm:text-base font-semibold transition-colors flex items-center justify-center gap-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-600">
+                  <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                  </svg>
+                  <span data-i18n="form_submit">Generate OPD Token &amp; Send on WhatsApp</span>
+                </button>
+              </form>
+
+              <!-- Instant OPD Token & WhatsApp Confirmation Summary -->
+              <div id="opdConfirmationCard" class="hidden mt-6 p-6 rounded-xl bg-teal-50 dark:bg-teal-950/40 border border-teal-200 dark:border-teal-800">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <p class="font-display font-bold text-teal-900 dark:text-teal-200 text-base">OPD Request Prepared</p>
+                  <span id="tokenCodeBadge" class="font-mono text-sm font-bold text-teal-800 dark:text-teal-300 tabular-nums"></span>
+                </div>
+                <dl id="confirmationDetails" class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm text-slate-700 dark:text-slate-300 mb-5"></dl>
+                <div class="flex flex-wrap items-center gap-3">
+                  <a id="directWaLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-teal-700 hover:bg-teal-800 text-white text-sm font-semibold transition-colors">
+                    Open WhatsApp Confirmation
+                  </a>
+                  <button id="resetBookingBtn" type="button" class="px-4 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                    Book Another Patient
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 8. REAL GOOGLE REVIEWS & PATIENT TESTIMONIALS                       -->
+    <!-- =================================================================== -->
+    <section id="reviews" class="py-16 lg:py-24 bg-white dark:bg-slate-950">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
+          <div class="max-w-2xl">
+            <p class="text-xs sm:text-sm font-semibold text-blue-700 dark:text-blue-400 mb-2" data-i18n="rev_kicker">Verified Patient Feedback</p>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white mb-3" data-i18n="rev_title">
+              Real Google Maps Patient Reviews
+            </h2>
+            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 tabular-nums" data-i18n="rev_summary">
+              Rated 4.3 out of 5 stars across 43 patient reviews on Google Maps for Dr. Jamal Zafar, G-8 Markaz, Islamabad.
+            </p>
+          </div>
+          <a href="https://maps.app.goo.gl/hTm36BsJog2J5uxH7" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-slate-300 dark:border-slate-700 text-sm font-semibold text-slate-800 dark:text-slate-100 hover:border-blue-700 dark:hover:border-blue-400 transition-colors whitespace-nowrap shrink-0" data-i18n="rev_google_link">
+            View All 43 Google Reviews
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Review 1: Ubaid Jadoon -->
+          <article class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 p-6 flex flex-col justify-between md:col-span-2 lg:col-span-1">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-blue-700 text-white font-display font-bold text-sm flex items-center justify-center shrink-0" aria-hidden="true">UJ</div>
+                  <div>
+                    <h3 class="text-sm font-bold text-slate-900 dark:text-white">Ubaid Jadoon</h3>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Google Review · 5 years ago</p>
+                  </div>
+                </div>
+                <span class="font-mono text-xs font-bold text-amber-600 dark:text-amber-400 tabular-nums">5.0 ★</span>
+              </div>
+              <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                “Very nice and kind — has a lot of knowledge and experience for diabetes patients. He checks the patient in depth and also checks prescriptions of other specialists. My patient had bypass surgery and diabetes was out of control; after consulting Dr. Jamal Zafar, diabetes is under control now.”
+              </p>
+            </div>
+          </article>
+
+          <!-- Review 2: Ahson Raza -->
+          <article class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-teal-700 text-white font-display font-bold text-sm flex items-center justify-center shrink-0" aria-hidden="true">AR</div>
+                  <div>
+                    <h3 class="text-sm font-bold text-slate-900 dark:text-white">Ahson Raza</h3>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Google Review · a year ago</p>
+                  </div>
+                </div>
+                <span class="font-mono text-xs font-bold text-amber-600 dark:text-amber-400 tabular-nums">5.0 ★</span>
+              </div>
+              <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                “Dr. Jamal is one of the most experienced, professional doctors, and most importantly he has an extreme level of understanding of issues patients go through. I wish if there were more than 5 stars I could give.”
+              </p>
+            </div>
+          </article>
+
+          <!-- Review 3: Ayesha Farhad -->
+          <article class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-slate-800 dark:bg-slate-700 text-white font-display font-bold text-sm flex items-center justify-center shrink-0" aria-hidden="true">AF</div>
+                  <div>
+                    <h3 class="text-sm font-bold text-slate-900 dark:text-white">Ayesha Farhad</h3>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Google Review · 6 months ago</p>
+                  </div>
+                </div>
+                <span class="font-mono text-xs font-bold text-amber-600 dark:text-amber-400 tabular-nums">5.0 ★</span>
+              </div>
+              <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                “It was my first meeting, but I am very satisfied with the way he listened to the patient.”
+              </p>
+            </div>
+          </article>
+
+          <!-- Review 4: sSa Ali -->
+          <article class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-blue-900 text-white font-display font-bold text-sm flex items-center justify-center shrink-0" aria-hidden="true">SA</div>
+                  <div>
+                    <h3 class="text-sm font-bold text-slate-900 dark:text-white">sSa Ali</h3>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Google Review · Edited 6 years ago</p>
+                  </div>
+                </div>
+                <span class="font-mono text-xs font-bold text-amber-600 dark:text-amber-400 tabular-nums">4.0 ★</span>
+              </div>
+              <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                “Dr. Jamal Zafar is a highly experienced medical specialist. People consult him from across the region for the treatment of diabetes.”
+              </p>
+            </div>
+          </article>
+
+          <!-- Review 5: Mehmood -->
+          <article class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 p-6 flex flex-col justify-between md:col-span-2">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-teal-800 text-white font-display font-bold text-sm flex items-center justify-center shrink-0" aria-hidden="true">MH</div>
+                  <div>
+                    <h3 class="text-sm font-bold text-slate-900 dark:text-white">Mehmood</h3>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Google Review · 8 years ago</p>
+                  </div>
+                </div>
+                <span class="font-mono text-xs font-bold text-amber-600 dark:text-amber-400 tabular-nums">5.0 ★</span>
+              </div>
+              <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                “He is a very good doctor! He helps diabetes patients and is very nice and kind to many people. I really suggest people go to him first.”
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 9. PATIENT GUIDE & HELPFUL FAQS ACCORDION                           -->
+    <!-- =================================================================== -->
+    <section id="faqs" class="py-16 lg:py-20 bg-slate-50 dark:bg-slate-900 border-y border-slate-200 dark:border-slate-800">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+          <p class="text-xs sm:text-sm font-semibold text-teal-700 dark:text-teal-400 mb-2" data-i18n="faq_kicker">Patient Information</p>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white" data-i18n="faq_title">
+            Frequently Asked Patient Questions
+          </h2>
+        </div>
+
+        <div class="space-y-3" id="faqAccordion">
+          <!-- FAQ 1 -->
+          <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 overflow-hidden">
+            <button type="button" aria-expanded="true" class="faq-trigger w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-display font-semibold text-slate-900 dark:text-white text-sm sm:text-base">
+              <span data-i18n="faq_1_q">What are the exact OPD hours, and what should I do in a 24/7 medical emergency?</span>
+              <svg class="faq-chevron w-5 h-5 text-slate-500 shrink-0 transition-transform rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-panel px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <p data-i18n="faq_1_a">
+                According to our verified Google Maps clinic schedule, Prof. Dr. Jamal Zafar holds OPD consultations on <strong>Monday, Wednesday, and Friday from 9:00 AM to 1:00 PM</strong> at Pakland Square, G-8 Markaz. You can message our WhatsApp OPD desk (+92 321 5299763) anytime to reserve an upcoming token. For life-threatening emergencies outside clinic hours (chest pain, unconsciousness, severe trauma), please proceed directly to the 24/7 Emergency Department at PIMS Hospital in adjacent Sector G-8/3, Islamabad.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-display font-semibold text-slate-900 dark:text-white text-sm sm:text-base">
+              <span data-i18n="faq_2_q">How do I book an OPD appointment with Prof. Dr. Jamal Zafar?</span>
+              <svg class="faq-chevron w-5 h-5 text-slate-500 shrink-0 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-panel hidden px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <p data-i18n="faq_2_a">
+                Appointments are recommended to minimize waiting times. Use the WhatsApp OPD Appointment form above to select your department, visit type, and preferred Mon/Wed/Fri slot. Your details open directly in WhatsApp (+92 321 5299763) for confirmation with the clinic reception desk.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-display font-semibold text-slate-900 dark:text-white text-sm sm:text-base">
+              <span data-i18n="faq_3_q">Are laboratory, HbA1c, and ultrasound tests available near the clinic?</span>
+              <svg class="faq-chevron w-5 h-5 text-slate-500 shrink-0 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-panel hidden px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <p data-i18n="faq_3_a">
+                Yes. Pakland Square in G-8 Markaz sits in Islamabad's main diagnostic hub, offering immediate access to computerized pathology labs (HbA1c, lipid profile, renal/liver panels), digital X-ray, and ultrasound suites within walking distance.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-display font-semibold text-slate-900 dark:text-white text-sm sm:text-base">
+              <span data-i18n="faq_4_q">Is the clinic wheelchair accessible for elderly or post-surgery patients?</span>
+              <svg class="faq-chevron w-5 h-5 text-slate-500 shrink-0 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-panel hidden px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <p data-i18n="faq_4_a">
+                Yes. As verified on Google Maps, the facility provides a wheelchair-accessible entrance, dedicated accessible parking in G-8 Markaz, wheelchair-accessible seating, and accessible restroom facilities. Please mention wheelchair assistance in your WhatsApp booking message if needed.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-display font-semibold text-slate-900 dark:text-white text-sm sm:text-base">
+              <span data-i18n="faq_5_q">Can I confirm current consultation fees and follow-up policies before arriving?</span>
+              <svg class="faq-chevron w-5 h-5 text-slate-500 shrink-0 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-panel hidden px-6 pb-5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <p data-i18n="faq_5_a">
+                Yes. We encourage all patients and families to confirm the current consultation fee and report follow-up window directly via WhatsApp or phone (+92 321 5299763) when booking your OPD slot so there are no surprises during your visit.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 10. INTERACTIVE GOOGLE MAPS LOCATION & VISIT OUR HOSPITAL           -->
+    <!-- =================================================================== -->
+    <section id="location" class="py-16 lg:py-24 bg-white dark:bg-slate-950">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-10">
+          <p class="text-xs sm:text-sm font-semibold text-blue-700 dark:text-blue-400 mb-2" data-i18n="loc_kicker">Exact Google Maps Location</p>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white mb-3" data-i18n="loc_title">
+            Visit Our Medical Center in G-8 Markaz, Islamabad
+          </h2>
+          <p class="text-slate-600 dark:text-slate-300 text-base" data-i18n="loc_sub">
+            Easily accessible from Faisal Avenue, 9th Avenue, and Ibn-e-Sina Road in Sector G-8 Markaz, Islamabad.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+          <!-- Interactive Google Map Iframe -->
+          <div class="lg:col-span-7 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900 min-h-[380px] lg:min-h-[460px]">
+            <iframe
+              title="Google Map Location for Dr. Jamal Zafar Medical Center, Pakland Square, G-8 Markaz, Islamabad"
+              src="https://maps.google.com/maps?q=33.6967694,73.0514017&z=17&output=embed"
+              width="100%"
+              height="100%"
+              style="border:0; min-height: 400px;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+
+          <!-- Hospital Location Info Card -->
+          <div class="lg:col-span-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 p-6 sm:p-8 flex flex-col justify-between">
+            <div class="space-y-6">
+              <div>
+                <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-1" data-i18n="loc_addr_label">Official Street Address</p>
+                <p class="text-sm sm:text-base font-semibold text-slate-900 dark:text-white leading-relaxed">
+                  Dr. Jamal Zafar — Hanif Diabetes Center<br />
+                  1st Floor, Office 5, 6, 7, Pakland Square<br />
+                  G-8 Markaz, Sector G-8, Islamabad, 44000, Pakistan
+                </p>
+                <p class="text-xs font-mono text-slate-500 dark:text-slate-400 mt-1">Plus Code: M3W2+PH Islamabad, Pakistan</p>
+              </div>
+
+              <div class="pt-5 border-t border-slate-200 dark:border-slate-800">
+                <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-2" data-i18n="loc_hours_label">OPD Consultation &amp; Emergency Hours</p>
+                <div class="space-y-1.5 text-sm tabular-nums">
+                  <p class="flex justify-between text-slate-800 dark:text-slate-200">
+                    <span>Mon / Wed / Fri (OPD):</span>
+                    <span class="font-mono font-semibold text-teal-700 dark:text-teal-400">9:00 AM – 1:00 PM</span>
+                  </p>
+                  <p class="flex justify-between text-slate-600 dark:text-slate-400">
+                    <span>Tue / Thu / Sat / Sun:</span>
+                    <span class="font-mono">Closed</span>
+                  </p>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 pt-1">
+                    WhatsApp Appointment Desk accepts inquiries 24/7 for upcoming Mon/Wed/Fri tokens.
+                  </p>
+                </div>
+              </div>
+
+              <div class="pt-5 border-t border-slate-200 dark:border-slate-800 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <a href="tel:+923215299763" class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-white dark:bg-slate-950 border border-slate-300 dark:border-slate-700 hover:border-blue-700 text-slate-900 dark:text-white text-sm font-semibold transition-colors whitespace-nowrap">
+                  <svg class="w-4 h-4 text-red-600 dark:text-red-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                  <span class="font-mono tabular-nums">0321 5299763</span>
+                </a>
+                <a href="https://wa.me/923215299763?text=Assalam-o-Alaikum%2C%20I%20need%20OPD%20appointment%20information%20for%20Dr.%20Jamal%20Zafar%20Medical%20Center." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-teal-700 hover:bg-teal-800 text-white text-sm font-semibold transition-colors whitespace-nowrap">
+                  <span data-i18n="loc_wa_btn">WhatsApp Desk</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-slate-200 dark:border-slate-800">
+              <a href="https://maps.app.goo.gl/hTm36BsJog2J5uxH7" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-blue-700 hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-700 text-white text-sm sm:text-base font-semibold transition-colors">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 0 1-2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/>
+                </svg>
+                <span data-i18n="loc_directions_btn">Get Directions on Google Maps</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- 11. FOOTER & PRIVACY POLICY MODAL                                     -->
+  <!-- ===================================================================== -->
+  <footer class="bg-slate-900 dark:bg-slate-950 text-slate-300 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-slate-800">
+        <div>
+          <p class="font-display text-lg font-bold text-white mb-3">Dr. Jamal Zafar Medical Center</p>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed mb-4">
+            Hanif Diabetes Center · 1st Floor, Office 5, 6, 7, Pakland Square, G-8 Markaz, Islamabad, 44000, Pakistan.
+          </p>
+          <p class="text-xs text-slate-400 font-mono tabular-nums">Phone / WhatsApp: +92 321 5299763</p>
+        </div>
+
+        <div>
+          <p class="text-sm font-semibold text-white mb-3">Clinical Departments</p>
+          <ul class="space-y-2 text-xs sm:text-sm text-slate-400">
+            <li><a href="#departments" class="hover:text-white transition-colors">Internal Medicine &amp; Diabetology</a></li>
+            <li><a href="#departments" class="hover:text-white transition-colors">Cardiology &amp; Chest Care</a></li>
+            <li><a href="#departments" class="hover:text-white transition-colors">Gynecology &amp; Antenatal Care</a></li>
+            <li><a href="#departments" class="hover:text-white transition-colors">Pediatrics &amp; Child Health</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-sm font-semibold text-white mb-3">OPD &amp; Emergency Info</p>
+          <ul class="space-y-2 text-xs sm:text-sm text-slate-400 tabular-nums">
+            <li>Mon, Wed, Fri: 9:00 AM – 1:00 PM</li>
+            <li>Tue, Thu, Sat, Sun: Closed</li>
+            <li>After-Hours Acute Trauma: PIMS G-8/3 Emergency</li>
+            <li><a href="#book-opd" class="text-teal-400 hover:underline">Book WhatsApp OPD Token</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-sm font-semibold text-white mb-3">Patient Resources</p>
+          <ul class="space-y-2 text-xs sm:text-sm text-slate-400">
+            <li><a href="#diagnostics" class="hover:text-white transition-colors">Pathology Lab &amp; Imaging</a></li>
+            <li><a href="#reviews" class="hover:text-white transition-colors">Verified Google Reviews (4.3★)</a></li>
+            <li><a href="https://maps.app.goo.gl/hTm36BsJog2J5uxH7" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Google Maps Directions</a></li>
+            <li><button id="openPrivacyBtn" type="button" class="hover:text-white underline underline-offset-4 transition-colors">Patient Privacy Policy</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>© <span id="currentYear"></span> Dr. Jamal Zafar Medical Center &amp; Diabetes Clinic, Islamabad. All rights reserved.</p>
+        <p>Healthcare Digital Portal · Designed for Pakistan Patients &amp; Families</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Privacy Policy Modal -->
+  <div id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-lg rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-xl">
+      <div class="flex items-center justify-between pb-4 mb-4 border-b border-slate-200 dark:border-slate-800">
+        <h2 id="privacyModalTitle" class="font-display text-lg font-bold text-slate-900 dark:text-white">Patient Privacy &amp; Appointment Data Policy</h2>
+        <button id="closePrivacyBtn" type="button" aria-label="Close privacy policy modal" class="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+        <p>Dr. Jamal Zafar Medical Center (Pakland Square, G-8 Markaz, Islamabad) respects patient confidentiality in accordance with clinical medical ethics.</p>
+        <p>Information entered into the OPD Appointment Booking form (your name, phone number, department choice, and preferred slot) is processed locally in your browser solely to format your WhatsApp booking message to <span class="font-mono">+92 321 5299763</span>. No medical records or personal details are stored on third-party tracking servers.</p>
+        <p>For urgent clinical matters, always speak directly with a licensed physician or visit the nearest emergency facility.</p>
+      </div>
+      <div class="mt-6 flex justify-end">
+        <button id="confirmPrivacyBtn" type="button" class="px-5 py-2.5 rounded-lg bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold transition-colors">
+          Understood
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 12. VANILLA JAVASCRIPT (Theme, EN/UR Switch, OPD Form, FAQ, Modal)    -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      // Set current copyright year
+      document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+      // -------------------------------------------------------------------
+      // A. LIGHT / DARK THEME TOGGLE
+      // -------------------------------------------------------------------
+      var themeBtn = document.getElementById('themeToggleBtn');
+      themeBtn.addEventListener('click', function () {
+        var isDark = document.documentElement.classList.toggle('dark');
+        try {
+          localStorage.setItem('jzmc_theme', isDark ? 'dark' : 'light');
+        } catch (e) {}
+      });
+
+      // -------------------------------------------------------------------
+      // B. MOBILE NAVIGATION DRAWER
+      // -------------------------------------------------------------------
+      var mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      var mobileDrawer = document.getElementById('mobileDrawer');
+      mobileMenuBtn.addEventListener('click', function () {
+        var expanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+        mobileMenuBtn.setAttribute('aria-expanded', String(!expanded));
+        mobileDrawer.classList.toggle('hidden');
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+        link.addEventListener('click', function () {
+          mobileDrawer.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // -------------------------------------------------------------------
+      // C. ENGLISH / URDU MULTI-LANGUAGE SWITCHER
+      // -------------------------------------------------------------------
+      var currentLang = 'en';
+      var translations = {
+        en: {
+          brand_name: 'Dr. Jamal Zafar Medical Center',
+          top_helpline: 'Clinic & Emergency Desk:',
+          top_hours: 'OPD Hours: Mon · Wed · Fri (9:00 AM – 1:00 PM)',
+          top_whatsapp: 'WhatsApp OPD Desk',
+          nav_home: 'Home',
+          nav_departments: 'Departments',
+          nav_diagnostics: 'Diagnostics',
+          nav_book: 'Book OPD',
+          nav_reviews: 'Reviews',
+          nav_location: 'Location',
+          nav_cta: 'Book OPD Appointment',
+          hero_loc_tag: 'G-8 Markaz, Islamabad',
+          hero_rating_tag: '4.3 ★ (43 Google Reviews)',
+          hero_spec_tag: 'Diabetologist & Medical Clinic',
+          hero_headline: 'Compassionate Clinical Care & Specialized Diabetes Excellence',
+          hero_subtitle: "Led by Prof. Dr. Jamal Zafar (Ex-Chairman Department of Medicine, PIMS) at Hanif Diabetes Center, Pakland Square, G-8 Markaz. Evidence-based internal medicine, chronic metabolic care, and coordinated diagnostic services for patients and families across Islamabad.",
+          hero_cta_primary: 'Book WhatsApp OPD',
+          hero_cta_secondary: 'Explore Departments',
+          hero_fact_1: 'Pakland Square, 1st Floor (Offices 5, 6, 7)',
+          hero_fact_2: 'Wheelchair Accessible Entrance & Parking',
+          hero_fact_3: 'Appointments Recommended',
+          kpi_1_label: 'Senior Clinical Legacy',
+          kpi_1_val: '35+ Years',
+          kpi_1_sub: 'Ex-Chairman Medicine, PIMS',
+          kpi_2_label: 'Verified Google Rating',
+          kpi_2_sub: 'Across 43 Google Reviews',
+          kpi_3_label: 'OPD Clinic Schedule',
+          kpi_3_val: 'Mon · Wed · Fri',
+          kpi_4_label: 'Direct Reception & WhatsApp',
+          kpi_4_sub: 'Pakland Square, G-8 Markaz',
+          dept_kicker: 'Clinical Specialties & Outpatient Care',
+          dept_title: 'Medical Departments & Coordinated Care Units',
+          dept_intro: 'Centered on Internal Medicine and Diabetes Management at Hanif Diabetes Center, G-8 Markaz, with direct outpatient consultation and coordinated specialist referrals across our medical network. Select any department below to pre-fill your OPD booking request.',
+          dept_1_title: 'General Medicine, Internal Care & Diabetology',
+          dept_2_title: 'Cardiology, Hypertension & Chest Care',
+          dept_3_title: 'Emergency Triage & Acute Care Guidance',
+          dept_4_title: 'Gynecology, Antenatal & Gestational Care',
+          dept_5_title: 'Pediatrics & Child Health OPD',
+          dept_6_title: 'General Surgery & Diabetic Foot Care',
+          dept_7_title: 'Orthopedics, Neuropathy & Physiotherapy',
+          dept_8_title: 'ENT, Eye (Retinopathy) & Dental OPD',
+          btn_book_dept: 'Book OPD in This Department',
+          doc_kicker: 'Lead Consultant Physician',
+          doc_card_title: 'OPD Consultation Schedule',
+          doc_cta: 'Reserve OPD Token',
+          diag_kicker: 'Diagnostics & Medical Infrastructure',
+          diag_title: 'Laboratory, Imaging & Patient Facilities in G-8 Markaz',
+          fac_1_title: 'Computerized Pathology & HbA1c Lab',
+          fac_2_title: 'Digital X-Ray & Ultrasound Suite',
+          fac_3_title: '24/7 Pharmacy & Insulin Cold-Chain',
+          fac_4_title: 'Private Consultation & Day-Care Suites',
+          fac_5_title: 'Sterile Procedure & Foot Care Support',
+          book_kicker: 'Fast Reception Desk',
+          book_title: 'Book Your OPD Appointment via WhatsApp',
+          form_name: 'Patient Full Name *',
+          form_phone: 'Phone / WhatsApp Number *',
+          form_dept: 'Select Department *',
+          form_visit: 'Visit Type',
+          form_date: 'Preferred Date *',
+          form_slot: 'Preferred Time Slot',
+          form_submit: 'Generate OPD Token & Send on WhatsApp',
+          rev_kicker: 'Verified Patient Feedback',
+          rev_title: 'Real Google Maps Patient Reviews',
+          rev_google_link: 'View All 43 Google Reviews',
+          faq_kicker: 'Patient Information',
+          faq_title: 'Frequently Asked Patient Questions',
+          loc_kicker: 'Exact Google Maps Location',
+          loc_title: 'Visit Our Medical Center in G-8 Markaz, Islamabad',
+          loc_addr_label: 'Official Street Address',
+          loc_hours_label: 'OPD Consultation & Emergency Hours',
+          loc_wa_btn: 'WhatsApp Desk',
+          loc_directions_btn: 'Get Directions on Google Maps'
+        },
+        ur: {
+          brand_name: 'ڈاکٹر جمال ظفر میڈیکل سینٹر',
+          top_helpline: 'کلینک اور ایمرجنسی ہیلپ لائن:',
+          top_hours: 'او پی ڈی اوقات: پیر · بدھ · جمعہ (صبح 9:00 تا دوپہر 1:00 بجے)',
+          top_whatsapp: 'واٹس ایپ او پی ڈی ڈیسک',
+          nav_home: 'ہوم',
+          nav_departments: 'شعبہ جات',
+          nav_diagnostics: 'لیبارٹری و تشخیص',
+          nav_book: 'او پی ڈی بکنگ',
+          nav_reviews: 'مریضوں کی آراء',
+          nav_location: 'لوکیشن',
+          nav_cta: 'او پی ڈی وقت لیں',
+          hero_loc_tag: 'جی-8 مرکز، اسلام آباد',
+          hero_rating_tag: '4.3 ★ (43 گوگل ریویوز)',
+          hero_spec_tag: 'ذیابیطس و جنرل میڈیسن کلینک',
+          hero_headline: 'شفقت آمیز طبی دیکھ بھال اور ذیابیطس کا ماہرانہ علاج',
+          hero_subtitle: 'پروفیسر ڈاکٹر جمال ظفر (سابق سربراہ شعبہ میڈیسن، پمز ہسپتال) کی زیرِ نگرانی حنیف ذیابیطس سینٹر، پاک لینڈ اسکوائر، جی-8 مرکز میں مستند علاج، شوگر کنٹرول اور جدید تشخیصی سہولیات۔',
+          hero_cta_primary: 'واٹس ایپ پر او پی ڈی بک کریں',
+          hero_cta_secondary: 'شعبہ جات دیکھیں',
+          hero_fact_1: 'پاک لینڈ اسکوائر، پہلی منزل (دفتر 5، 6، 7)',
+          hero_fact_2: 'وہیل چیئر رسائی اور پارکنگ کی سہولت',
+          hero_fact_3: 'پہلے سے وقت لینا بہتر ہے',
+          kpi_1_label: 'طبی تجربہ',
+          kpi_1_val: '35+ سال',
+          kpi_1_sub: 'سابق سربراہ میڈیسن، پمز',
+          kpi_2_label: 'گوگل میپس ریٹنگ',
+          kpi_2_sub: '43 تصدیق شدہ ریویوز',
+          kpi_3_label: 'او پی ڈی اوقات',
+          kpi_3_val: 'پیر · بدھ · جمعہ',
+          kpi_4_label: 'ڈائریکٹ فون اور واٹس ایپ',
+          kpi_4_sub: 'پاک لینڈ اسکوائر، جی-8 مرکز',
+          dept_kicker: 'ماہرانہ طبی شعبہ جات',
+          dept_title: 'میڈیکل ڈیپارٹمنٹس اور او پی ڈی سہولیات',
+          dept_intro: 'حنیف ذیابیطس سینٹر، جی-8 مرکز میں جنرل میڈیسن، شوگر کے علاج اور دیگر ماہرانہ شعبہ جات کے لیے نیچے دیے گئے کسی بھی بٹن پر کلک کر کے اپنا او پی ڈی ٹوکن بک کریں۔',
+          dept_1_title: 'جنرل میڈیسن اور ذیابیطس (شوگر) کلینک',
+          dept_2_title: 'امراضِ قلب، بلڈ پریشر اور سینے کا علاج',
+          dept_3_title: 'ایمرجنسی رہنمائی اور فوری طبی امداد',
+          dept_4_title: 'گائنی، زچہ و بچہ اور دورانِ حمل ذیابیطس',
+          dept_5_title: 'امراضِ اطفال (بچوں کا کلینک)',
+          dept_6_title: 'جنرل سرجری اور شوگر کے زخموں کا علاج',
+          dept_7_title: 'ہڈیوں، جوڑوں اور فزیوتھراپی کا شعبہ',
+          dept_8_title: 'ناک، کان، گلا، آنکھ اور دانتوں کی او پی ڈی',
+          btn_book_dept: 'اس شعبے میں او پی ڈی بک کریں',
+          doc_kicker: 'سینئر کنسلٹنٹ فزیشن',
+          doc_card_title: 'او پی ڈی کلینک شیڈول',
+          doc_cta: 'او پی ڈی ٹوکن حاصل کریں',
+          diag_kicker: 'تشخیصی لیبارٹری اور سہولیات',
+          diag_title: 'جی-8 مرکز میں لیبارٹری، ایکسرے اور الٹراساؤنڈ',
+          fac_1_title: 'کمپیوٹرائزڈ پیتھالوجی اور HbA1c لیب',
+          fac_2_title: 'ڈیجیٹل ایکسرے اور الٹراساؤنڈ سوئٹ',
+          fac_3_title: '24/7 فارمیسی اور انسولین کولڈ چین',
+          fac_4_title: 'پرائیویٹ مشاورتی کمرے اور ویٹنگ لاؤنج',
+          fac_5_title: 'اسٹیرائل ڈریسنگ اور فٹ کیئر سپورٹ',
+          book_kicker: 'فوری ریسیپشن ڈیسک',
+          book_title: 'واٹس ایپ کے ذریعے او پی ڈی اپائنٹمنٹ بک کریں',
+          form_name: 'مریض کا پورا نام *',
+          form_phone: 'فون / واٹس ایپ نمبر *',
+          form_dept: 'شعبہ منتخب کریں *',
+          form_visit: 'وزٹ کی قسم',
+          form_date: 'مطلوبہ تاریخ *',
+          form_slot: 'مطلوبہ وقت',
+          form_submit: 'او پی ڈی ٹوکن بنائیں اور واٹس ایپ پر بھیجیں',
+          rev_kicker: 'مریضوں کا اعتماد',
+          rev_title: 'گوگل میپس پر مریضوں کے حقیقی تاثرات',
+          rev_google_link: 'تمام 43 گوگل ریویوز دیکھیں',
+          faq_kicker: 'مریضوں کے لیے رہنمائی',
+          faq_title: 'اکثر پوچھے جانے والے سوالات',
+          loc_kicker: 'گوگل میپس لوکیشن',
+          loc_title: 'جی-8 مرکز، اسلام آباد میں ہمارے کلینک تشریف لائیں',
+          loc_addr_label: 'کلینک کا مکمل پتہ',
+          loc_hours_label: 'او پی ڈی اور ایمرجنسی اوقات',
+          loc_wa_btn: 'واٹس ایپ ڈیسک',
+          loc_directions_btn: 'گوگل میپس پر راستہ دیکھیں'
+        }
+      };
+
+      var langBtn = document.getElementById('langToggleBtn');
+      langBtn.addEventListener('click', function () {
+        currentLang = currentLang === 'en' ? 'ur' : 'en';
+        document.documentElement.lang = currentLang;
+        document.documentElement.dir = currentLang === 'ur' ? 'rtl' : 'ltr';
+        langBtn.textContent = currentLang === 'ur' ? 'English / اردو' : 'اردو / EN';
+
+        var dict = translations[currentLang];
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          var key = el.getAttribute('data-i18n');
+          if (dict[key]) {
+            el.textContent = dict[key];
+          }
+        });
+      });
+
+      // -------------------------------------------------------------------
+      // D. DEPARTMENT BUTTONS -> SCROLL & PRE-SELECT BOOKING DROPDOWN
+      // -------------------------------------------------------------------
+      var deptSelect = document.getElementById('departmentSelect');
+      var bookSection = document.getElementById('book-opd');
+      document.querySelectorAll('.book-dept-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var chosen = btn.getAttribute('data-dept');
+          if (chosen && deptSelect) {
+            deptSelect.value = chosen;
+          }
+          bookSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          setTimeout(function () {
+            document.getElementById('patientName').focus({ preventScroll: true });
+          }, 450);
+        });
+      });
+
+      // -------------------------------------------------------------------
+      // E. INTERACTIVE WHATSAPP OPD APPOINTMENT FORM & TOKEN GENERATOR
+      // -------------------------------------------------------------------
+      var dateInput = document.getElementById('preferredDate');
+      var dateHint = document.getElementById('dateHint');
+      var todayStr = new Date().toISOString().split('T')[0];
+      dateInput.setAttribute('min', todayStr);
+      dateInput.value = todayStr;
+
+      dateInput.addEventListener('change', function () {
+        if (!dateInput.value) return;
+        var d = new Date(dateInput.value + 'T00:00:00');
+        var day = d.getDay(); // 0=Sun, 1=Mon, 2=Tue, 3=Wed, 4=Thu, 5=Fri, 6=Sat
+        if (day === 1 || day === 3 || day === 5) {
+          dateHint.textContent = 'Selected day is an active OPD day (9:00 AM – 1:00 PM).';
+          dateHint.className = 'text-xs text-teal-700 dark:text-teal-400 mt-1 font-medium';
+        } else {
+          dateHint.textContent = 'Note: Clinic OPD is normally closed on this day; reception will suggest the nearest Mon/Wed/Fri slot via WhatsApp.';
+          dateHint.className = 'text-xs text-amber-700 dark:text-amber-400 mt-1 font-medium';
+        }
+      });
+
+      var form = document.getElementById('opdBookingForm');
+      var errorBox = document.getElementById('formErrorBox');
+      var confirmCard = document.getElementById('opdConfirmationCard');
+      var tokenBadge = document.getElementById('tokenCodeBadge');
+      var confirmDetails = document.getElementById('confirmationDetails');
+      var directWaLink = document.getElementById('directWaLink');
+      var resetBtn = document.getElementById('resetBookingBtn');
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        errorBox.classList.add('hidden');
+
+        var name = document.getElementById('patientName').value.trim();
+        var phoneRaw = document.getElementById('patientPhone').value.trim();
+        var dept = deptSelect.value;
+        var visitType = document.getElementById('visitType').value;
+        var prefDate = dateInput.value;
+        var prefSlot = document.getElementById('preferredSlot').value;
+
+        var digits = phoneRaw.replace(/\D/g, '');
+        if (name.length < 2) {
+          errorBox.textContent = 'Please enter the patient’s full name.';
+          errorBox.classList.remove('hidden');
+          document.getElementById('patientName').focus();
+          return;
+        }
+        if (digits.length < 10 || digits.length > 13) {
+          errorBox.textContent = 'Please enter a valid Pakistani mobile or WhatsApp number (e.g., 0300-1234567).';
+          errorBox.classList.remove('hidden');
+          document.getElementById('patientPhone').focus();
+          return;
+        }
+        if (!prefDate) {
+          errorBox.textContent = 'Please choose your preferred appointment date.';
+          errorBox.classList.remove('hidden');
+          dateInput.focus();
+          return;
+        }
+
+        // Generate clean deterministic-looking OPD Token ID
+        var tokenNum = 'OPD-JZ-' + String(Math.floor(1000 + Math.random() * 9000));
+        var msg = [
+          '*OPD Appointment Request — Dr. Jamal Zafar Medical Center*',
+          'Token Ref: ' + tokenNum,
+          'Patient Name: ' + name,
+          'Contact Number: ' + phoneRaw,
+          'Department: ' + dept,
+          'Visit Type: ' + visitType,
+          'Preferred Date: ' + prefDate,
+          'Preferred Slot: ' + prefSlot,
+          'Location: Pakland Square, G-8 Markaz, Islamabad'
+        ].join('\n');
+
+        var waUrl = 'https://wa.me/923215299763?text=' + encodeURIComponent(msg);
+
+        tokenBadge.textContent = 'Ref: ' + tokenNum;
+        confirmDetails.innerHTML =
+          '<div><dt class="text-slate-500 dark:text-slate-400">Patient</dt><dd class="font-semibold text-slate-900 dark:text-white"></dd></div>' +
+          '<div><dt class="text-slate-500 dark:text-slate-400">Department</dt><dd class="font-semibold text-slate-900 dark:text-white"></dd></div>' +
+          '<div><dt class="text-slate-500 dark:text-slate-400">Visit &amp; Date</dt><dd class="font-semibold text-slate-900 dark:text-white tabular-nums"></dd></div>' +
+          '<div><dt class="text-slate-500 dark:text-slate-400">Time Slot</dt><dd class="font-semibold text-slate-900 dark:text-white"></dd></div>';
+
+        var dds = confirmDetails.querySelectorAll('dd');
+        dds[0].textContent = name + ' (' + phoneRaw + ')';
+        dds[1].textContent = dept;
+        dds[2].textContent = visitType + ' · ' + prefDate;
+        dds[3].textContent = prefSlot;
+
+        directWaLink.setAttribute('href', waUrl);
+        confirmCard.classList.remove('hidden');
+        confirmCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+        // Trigger anchor navigation to WhatsApp (visible CTA also remains in confirmation card)
+        directWaLink.click();
+      });
+
+      resetBtn.addEventListener('click', function () {
+        form.reset();
+        dateInput.value = todayStr;
+        confirmCard.classList.add('hidden');
+        errorBox.classList.add('hidden');
+      });
+
+      // -------------------------------------------------------------------
+      // F. FAQ ACCORDION
+      // -------------------------------------------------------------------
+      document.querySelectorAll('.faq-trigger').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+          var panel = trigger.nextElementSibling;
+          var icon = trigger.querySelector('.faq-chevron');
+
+          trigger.setAttribute('aria-expanded', String(!isExpanded));
+          if (isExpanded) {
+            panel.classList.add('hidden');
+            icon.classList.remove('rotate-180');
+          } else {
+            panel.classList.remove('hidden');
+            icon.classList.add('rotate-180');
+          }
+        });
+      });
+
+      // -------------------------------------------------------------------
+      // G. PRIVACY POLICY MODAL
+      // -------------------------------------------------------------------
+      var privacyModal = document.getElementById('privacyModal');
+      var openPrivacyBtn = document.getElementById('openPrivacyBtn');
+      var closePrivacyBtn = document.getElementById('closePrivacyBtn');
+      var confirmPrivacyBtn = document.getElementById('confirmPrivacyBtn');
+
+      function openModal() {
+        privacyModal.classList.remove('hidden');
+        closePrivacyBtn.focus();
+      }
+      function closeModal() {
+        privacyModal.classList.add('hidden');
+        openPrivacyBtn.focus();
+      }
+
+      openPrivacyBtn.addEventListener('click', openModal);
+      closePrivacyBtn.addEventListener('click', closeModal);
+      confirmPrivacyBtn.addEventListener('click', closeModal);
+      privacyModal.addEventListener('click', function (e) {
+        if (e.target === privacyModal) closeModal();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !privacyModal.classList.contains('hidden')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
